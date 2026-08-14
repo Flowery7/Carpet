@@ -1,0 +1,19 @@
+{
+  "business_name": "LPL Carpet Cleaning",
+  "domain": "lplcarpetcleaning.co.uk",
+  "business_type": "Carpet and Upholstery Cleaning",
+  "area": "Ewell, Surrey and surrounding areas",
+  "colour_scheme": "soft light blues, deeper blue, grey",
+  "services": [
+    "Domestic Carpet Cleaning",
+    "Upholstery & Sofa Cleaning",
+    "Commercial Cleaning",
+    "Mattress Cleaning",
+    "Stain & Odour Removal",
+    "Antibacterial Treatment"
+  ],
+  "phone": "07700 900000",
+  "email": "info@lplcarpetcleaning.co.uk",
+  "pages": ["index.html", "about.html", "blog.html"],
+  "created": "2026-08-13"
+}
